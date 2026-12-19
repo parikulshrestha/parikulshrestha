@@ -1,5 +1,5 @@
 <a href="https://github.com/parikulshrestha">
-  <img src="assets/pari-hero.svg" width="100%" alt="Pari Kulshrestha — BCA AI and Data Science Student">
+  <img src="assets/pari-banner.png" width="100%" alt="Pari Kulshrestha — BCA AI and Data Science Student">
 </a>
 <p align="center">
   <a href="https://github.com/parikulshrestha?tab=repositories">
