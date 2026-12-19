@@ -1,7 +1,6 @@
 <a href="https://github.com/parikulshrestha">
   <img src="assets/pari-hero.svg" width="100%" alt="Pari Kulshrestha — BCA AI and Data Science Student">
 </a>
-
 <p align="center">
   <a href="https://github.com/parikulshrestha?tab=repositories">
     <img src="https://img.shields.io/badge/Portfolio-Explore_Projects-701A3D?style=for-the-badge&labelColor=190B12&logo=github&logoColor=F8F0F3" alt="Projects">
