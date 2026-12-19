@@ -15,6 +15,12 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         with:
@@ -22,7 +28,10 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=%23E5B5C7&color_dots=%23190B12,%23451126,%23701A3D,%23C77B9B,%23E5B5C7
 
-      - name: Publish snake
+      - name: Generate progress chart
+        run: node tools/generate-progress.cjs dist/progress-over-time.svg
+
+      - name: Publish contribution graphics
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
