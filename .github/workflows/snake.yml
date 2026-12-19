@@ -1,0 +1,31 @@
+name: Generate Pari Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: parikulshrestha
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=%23E5B5C7&color_dots=%23190B12,%23451126,%23701A3D,%23C77B9B,%23E5B5C7
+
+      - name: Publish snake
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
