@@ -19,30 +19,11 @@
     </linearGradient>
 
     <g id="card">
-  <rect width="360" height="200" rx="16"
-    fill="#190B12"
-    stroke="#C77B9B"
-    stroke-opacity=".4"/>
-
-  <!-- Moving border -->
-  <rect x="1" y="1" width="358" height="198" rx="15"
-    fill="none"
-    stroke="#E5B5C7"
-    stroke-width="2.5"
-    stroke-linecap="round"
-    pathLength="100"
-    stroke-dasharray="16 84">
-
-    <animate attributeName="stroke-dashoffset"
-      from="0"
-      to="-100"
-      dur="4s"
-      repeatCount="indefinite"/>
-  </rect>
-
-  <rect x="0" y="24" width="4" height="45"
-    rx="2" fill="#C77B9B"/>
-</g>
+      <rect width="360" height="200" rx="16"
+        fill="#190B12" stroke="#C77B9B" stroke-opacity=".4"/>
+      <rect x="0" y="24" width="4" height="45" rx="2"
+        fill="#C77B9B"/>
+    </g>
   </defs>
 
   <style>
@@ -151,4 +132,4 @@
   <rect x="1" y="1" width="1198" height="498" rx="19"
     fill="none" stroke="url(#border)" stroke-opacity=".5"/>
 
-</svg><
+</svg>
