@@ -1,1 +1,134 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10070C"/><stop offset="1" stop-color="#451126"/></linearGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#C77B9B" stroke-opacity=".12"/></pattern></defs><rect width="1000" height="140" rx="16" fill="url(#bg)"/><rect width="1000" height="140" rx="16" fill="url(#grid)"/><text x="30" y="42" font-family="Georgia" font-size="25" fill="#F8F0F3">Programming &amp; machine learning</text><text x="30" y="79" font-family="Arial" font-size="19" fill="#E5B5C7">Python  /  Java  /  C  /  C++</text><text x="30" y="111" font-family="Arial" font-size="17" fill="#F8F0F3">Learning through practical projects and problem-solving</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1200 370" width="1200" height="370"
+  role="img" aria-label="Pari's learning toolkit">
+
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#190B12"/>
+      <stop offset="1" stop-color="#10070C"/>
+    </linearGradient>
+
+    <radialGradient id="glow" cx="85%" cy="20%" r="75%">
+      <stop stop-color="#701A3D" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#451126" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="28" height="28"
+      patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none"
+        stroke="#C77B9B" stroke-opacity=".1"/>
+    </pattern>
+
+    <linearGradient id="border" x2="1" y2="1">
+      <stop stop-color="#E5B5C7"/>
+      <stop offset="1" stop-color="#701A3D"/>
+    </linearGradient>
+
+    <g id="card">
+      <rect width="268" height="78" rx="14"
+        fill="#27101C" stroke="#C77B9B"
+        stroke-opacity=".35"/>
+      <rect x="0" y="16" width="3" height="46"
+        rx="1.5" fill="#C77B9B"/>
+    </g>
+  </defs>
+
+  <style>
+    .serif {
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .mono {
+      font-family: Consolas, Menlo, monospace;
+    }
+    .heading {
+      font-family: Arial, sans-serif;
+      font-size: 22px;
+      fill: #F8F0F3;
+    }
+    .sub {
+      font-family: Consolas, monospace;
+      font-size: 12px;
+      fill: #E5B5C7;
+    }
+    .appear {
+      animation: appear 1s ease both;
+    }
+    @keyframes appear {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .appear { animation: none; }
+    }
+  </style>
+
+  <rect width="1200" height="370" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="370" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="370" rx="18" fill="url(#glow)"/>
+
+  <g class="appear">
+    <text class="mono" x="40" y="36" font-size="12"
+      letter-spacing="3" fill="#C77B9B">
+      PARI · LEARNING TOOLKIT
+    </text>
+
+    <text class="serif" x="38" y="83" font-size="42"
+      fill="#F8F0F3">Technologies I'm Learning</text>
+
+    <path d="M40 104H1160" stroke="url(#border)" fill="none"/>
+  </g>
+
+  <g class="appear" transform="translate(40 126)">
+    <use href="#card"/>
+    <text class="heading" x="20" y="34">Python</text>
+    <text class="sub" x="20" y="58">Programming · Data</text>
+  </g>
+
+  <g class="appear" transform="translate(324 126)">
+    <use href="#card"/>
+    <text class="heading" x="20" y="34">Java</text>
+    <text class="sub" x="20" y="58">Object-oriented programming</text>
+  </g>
+
+  <g class="appear" transform="translate(608 126)">
+    <use href="#card"/>
+    <text class="heading" x="20" y="34">C Programming</text>
+    <text class="sub" x="20" y="58">Programming fundamentals</text>
+  </g>
+
+  <g class="appear" transform="translate(892 126)">
+    <use href="#card"/>
+    <text class="heading" x="20" y="34">R Programming</text>
+    <text class="sub" x="20" y="58">Statistics · Data analysis</text>
+  </g>
+
+  <g class="appear" transform="translate(40 220)">
+    <use href="#card"/>
+    <text class="heading" x="20" y="34">Machine Learning</text>
+    <text class="sub" x="20" y="58">AI · Model learning</text>
+  </g>
+
+  <g class="appear" transform="translate(324 220)">
+    <use href="#card"/>
+    <text class="heading" x="20" y="34">DBMS</text>
+    <text class="sub" x="20" y="58">Databases · SQL concepts</text>
+  </g>
+
+  <g class="appear" transform="translate(608 220)">
+    <use href="#card"/>
+    <text class="heading" x="20" y="34">DSA</text>
+    <text class="sub" x="20" y="58">Data structures · Algorithms</text>
+  </g>
+
+  <g class="appear" transform="translate(892 220)">
+    <use href="#card"/>
+    <text class="heading" x="20" y="34">Web Development</text>
+    <text class="sub" x="20" y="58">HTML · CSS · JavaScript</text>
+  </g>
+
+  <text class="mono" x="40" y="335" font-size="13"
+    fill="#B6A3AC">Learning through practice and projects.</text>
+
+  <rect x=".8" y=".8" width="1198.4" height="368.4"
+    rx="17" fill="none" stroke="#C77B9B" stroke-opacity=".3"/>
+</svg>
