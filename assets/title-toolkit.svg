@@ -1,1 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10070C"/><stop offset="1" stop-color="#451126"/></linearGradient><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#C77B9B" stroke-opacity=".12"/></pattern></defs><rect width="1000" height="110" rx="16" fill="url(#bg)"/><rect width="1000" height="110" rx="16" fill="url(#grid)"/><text x="26" y="55" font-family="Georgia" font-size="31" fill="#C77B9B">04</text><text x="102" y="55" font-family="Georgia" font-size="33" fill="#F8F0F3">Toolkit</text><text x="103" y="84" font-family="Arial" font-size="15" fill="#E5B5C7">The tools I explore</text><path d="M760 58H963" stroke="#C77B9B" stroke-width="2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1200 120" width="1200" height="120"
+  role="img" aria-label="04 Toolkit: Pari's Technologies">
+
+  <defs>
+    <linearGradient id="tk-line" gradientUnits="userSpaceOnUse"
+      x1="40" y1="0" x2="1160" y2="0">
+      <stop offset="0" stop-color="#C77B9B"/>
+      <stop offset=".6" stop-color="#701A3D"/>
+      <stop offset="1" stop-color="#701A3D" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="tk-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E5B5C7"/>
+      <stop offset=".5" stop-color="#F8F0F3"/>
+      <stop offset="1" stop-color="#C77B9B"/>
+    </linearGradient>
+
+    <radialGradient id="tk-pulse">
+      <stop offset="0" stop-color="#F8F0F3"/>
+      <stop offset=".5" stop-color="#E5B5C7" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#C77B9B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <style>
+    .tk-serif {
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .tk-mono {
+      font-family: Consolas, Menlo, monospace;
+    }
+    .tk-in {
+      animation: tk-in 1.1s ease both;
+    }
+    .tk-d2 { animation-delay: .2s; }
+    .tk-d3 { animation-delay: .45s; }
+
+    @keyframes tk-in {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .tk-in { animation: none; }
+    }
+  </style>
+
+  <g class="tk-in">
+    <text class="tk-mono" x="40" y="34"
+      font-size="12" letter-spacing="3" fill="#C77B9B">
+      <tspan fill="#E5B5C7">04</tspan>   TOOLKIT
+    </text>
+  </g>
+
+  <g class="tk-in tk-d2">
+    <text class="tk-serif" x="38" y="84"
+      font-size="44" font-weight="300"
+      letter-spacing="-1" fill="#F8F0F3">
+      My Tech <tspan font-style="italic"
+        fill="url(#tk-sheen)">Toolkit.</tspan>
+    </text>
+  </g>
+
+  <g class="tk-in tk-d3">
+    <text class="tk-mono" x="1160" y="34"
+      text-anchor="end" font-size="10.5"
+      letter-spacing="2.4" fill="#B6A3AC">
+      TECHNOLOGIES
+    </text>
+
+    <text class="tk-mono" x="1160" y="78"
+      text-anchor="end" font-size="13" fill="#E5B5C7">
+      Python · Java · C · R · ML · DBMS · DSA
+    </text>
+  </g>
+
+  <path d="M40 106 H1160"
+    stroke="url(#tk-line)" stroke-width="1" fill="none"/>
+
+  <circle cx="40" cy="106" r="7"
+    fill="url(#tk-pulse)" opacity="0">
+    <animate attributeName="cx"
+      values="40;1160" dur="6s"
+      begin="2.3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+      values="0;1;0" keyTimes="0;.15;1"
+      dur="6s" begin="2.3s" repeatCount="indefinite"/>
+  </circle>
+</svg>
