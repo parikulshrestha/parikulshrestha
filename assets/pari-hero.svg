@@ -19,7 +19,7 @@
   <g font-family="Consolas, monospace" fill="#C77B9B">
     <rect x="54" y="37" width="264" height="32" rx="16" fill="#190B12" stroke="#701A3D"/>
     <circle cx="72" cy="53" r="4" fill="#C77B9B"/>
-    <text x="86" y="57" font-size="12">pari@portfolio: ~</text>
+    <text x="86" y="57" font-size="12">PARI KULSHRESTHA</text>
     <text x="55" y="113" font-size="13" letter-spacing="3">AI · WEB DEVELOPMENT · ML</text>
   </g>
   <g font-family="Georgia, 'Times New Roman', serif" fill="#F8F0F3">
@@ -28,7 +28,7 @@
     <text x="55" y="347" font-size="23" font-style="italic" fill="#B6A3AC">Learning, building and exploring technology.</text>
   </g>
   <path d="M55 309H730" stroke="url(#line)" stroke-width="1.5" fill="none"/>
-  <text x="55" y="388" font-family="Consolas, monospace" font-size="14" letter-spacing="2" fill="#E5B5C7">BCA STUDENT · AI &amp; DATA SCIENCE</text>
+  <text x="55" y="388" font-family="Consolas, monospace" font-size="14" letter-spacing="2" fill="#E5B5C7">BCA STUDENT · Artificial intelligence &amp; DATA SCIENCE</text>
   <g fill="none" stroke="#C77B9B" stroke-opacity=".32">
     <circle cx="965" cy="233" r="198"/>
     <ellipse cx="965" cy="233" rx="210" ry="123" transform="rotate(-35 965 233)"/>
@@ -40,7 +40,7 @@
   </g>
   <path d="M830 390V208a135 135 0 0 1 270 0v182Z" fill="none" stroke="#E5B5C7" stroke-opacity=".65"/>
   <g fill="#E5B5C7"><circle cx="773" cy="233" r="3"/><circle cx="1109" cy="116" r="3"/><circle cx="1147" cy="274" r="2"/></g>
-  <text x="55" y="449" font-family="Consolas, monospace" font-size="11" letter-spacing="2" fill="#B6A3AC">GRAPHIC ERA UNIVERSITY · PYTHON · JAVA · WEB DEVELOPMENT</text>
+  <text x="55" y="449" font-family="Consolas, monospace" font-size="11" letter-spacing="2" fill="#B6A3AC"> PYTHON · JAVA · WEB DEVELOPMENT</text>
 </g>
 <rect x=".5" y=".5" width="1199" height="479" rx="21.5" fill="none" stroke="#C77B9B" stroke-opacity=".2"/>
 </svg>
