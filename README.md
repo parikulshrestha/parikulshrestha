@@ -56,6 +56,9 @@
   <a href="https://github.com/parikulshrestha">
     <img width="180" src="https://img.shields.io/badge/GitHub-Follow-701A3D?style=for-the-badge&labelColor=190B12&logo=github&logoColor=F8F0F3" alt="GitHub">
   </a>
+  <a href="https://leetcode.com/u/pari_kulshrestha/">
+    <img width="180" src="https://img.shields.io/badge/LeetCode-Profile-701A3D?style=for-the-badge&labelColor=190B12&logo=leetcode&logoColor=F8F0F3" alt="LeetCode">
+  </a>
   <a href="https://www.linkedin.com/in/pari-kulshrestha/">
     <img width="180" src="https://img.shields.io/badge/LinkedIn-Connect-701A3D?style=for-the-badge&labelColor=190B12&logo=linkedin&logoColor=F8F0F3" alt="LinkedIn">
   </a>
